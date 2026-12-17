@@ -24,3 +24,14 @@
 The team uses GitHub Issues, branches, commits, and Pull Requests to organize and review project work.
 
 Changes will be reviewed by the other team member before being merged into the main branch.
+## Team Reflection
+
+Through this project, we learned how to use GitHub for team collaboration.
+
+We learned how to create repositories, issues, branches, and commits.
+
+We practiced creating Pull Requests and reviewing each other's work.
+
+The easiest part was creating files and organizing project tasks.
+
+The most challenging part was understanding the Pull Request review and merge process.
